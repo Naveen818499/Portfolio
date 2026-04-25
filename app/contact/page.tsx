@@ -32,7 +32,7 @@ const faqs = [
 function ContactSkeleton() {
   return (
     <main className="min-h-screen bg-background px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-      <div className="max-w-6xl mx-auto animate-pulse">
+      <div className="max-w-6xl mx-auto animate-pulse pt-6">
         <div className="mb-12 space-y-3">
           <div className="h-12 bg-white/30 rounded-xl w-1/2" />
           <div className="h-5 bg-white/30 rounded w-2/3" />
@@ -107,8 +107,8 @@ export default function Contact() {
           <main className="min-h-screen bg-background">
             <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
               <div className="max-w-6xl mx-auto">
-                <div className="mb-12 sm:mb-16">
-                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 mt-4">
+                <div className="mb-6 lg:mb-10">
+                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 pt-6">
                     Let's <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Connect</span>
                   </h1>
                   <p className="text-base sm:text-lg text-muted-foreground max-w-2xl">

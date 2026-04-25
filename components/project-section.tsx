@@ -48,13 +48,13 @@ export default function ProjectsSection() {
   const { elementRef, isVisible } = useScrollAnimation();
 
   return (
-    <section id="projects" ref={elementRef} className="bg-card/20 relative overflow-hidden">
+    <section id="projects" ref={elementRef} className="relative overflow-hidden">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -bottom-1/2 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-primary/5 rounded-full blur-3xl" />
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <div className={`mb-13 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+        <div className={`mb-10 sm:mb-12 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4">Featured Projects</h2>
           <div className="w-16 sm:w-20 h-1 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full" />
         </div>
