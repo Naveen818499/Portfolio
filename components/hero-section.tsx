@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import ResumeButton from '@/components/resume-button';
 
 export default function HeroSection() {
   const [text, setText] = useState('');
@@ -42,9 +43,10 @@ export default function HeroSection() {
         </div>
 
         <div className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-          <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
+          <h2 className="text-2xl md:text-3xl mb-2 font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
             {text}
-            <span className="animate-pulse">|</span>
+            {/* <span className="animate-pulse">|</span>
+            FullStack Developer */}
           </h2>
         </div>
 
@@ -58,16 +60,17 @@ export default function HeroSection() {
         </div>
 
         <p className="text-sm sm:text-base lg:text-lg text-justify text-slate-300 leading-relaxed animate-fade-in-up px-2" style={{ animationDelay: '0.6s' }}>
-          Frontend Developer with 3+ years of hands-on experience in React, Vue, and Next.js. Pixel-perfectionist passionate about crafting highly responsive, visually consistent UIs, building scalable architectures, integrating RESTful APIs, and optimizing performance for seamless user experiences.
+          Frontend Developer with 3.5+ years of hands-on experience in React, Vue, and Next.js. Pixel-perfectionist passionate about crafting highly responsive, visually consistent UIs, building scalable architectures, integrating RESTful APIs, and optimizing performance for seamless user experiences.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up px-4 sm:px-0" style={{ animationDelay: '0.8s' }}>
           <a href="/experience" className="px-6 sm:px-8 py-3 sm:py-4 bg-cyan-500 text-background font-semibold rounded-lg hover:bg-cyan-400 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-cyan-500/30 text-sm sm:text-base">
             View My Work
           </a>
-          <a href="/contact" className="px-6 sm:px-8 py-3 sm:py-4 border border-cyan-500 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-500/10 transition-all duration-300 text-sm sm:text-base">
+          <a href="/contact" className="px-6 sm:px-8 py-3 sm:py-4 bg-cyan-500/10 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-500/20 transition-all duration-300 text-sm sm:text-base outline-none">
             Get in Touch
           </a>
+          <ResumeButton />
         </div>
 
         <div className="animate-fade-in-up pt-7" style={{ animationDelay: '1s' }}>

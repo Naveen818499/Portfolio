@@ -18,7 +18,7 @@ const contactInfo = [
 
 const socialLinks = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/naveen-thanniru-0bbbb4201', icon: '💼' },
-  { name: 'GitHub', url: 'https://github.com/naveenthanniru?tab=packages', icon: '⚙️' },
+  { name: 'GitHub', url: 'https://github.com/dashboard', icon: '⚙️' },
   { name: 'Portfolio', url: '/', icon: '🌐' },
 ];
 
@@ -180,7 +180,7 @@ export default function Contact() {
                                 className="w-full px-4 py-3 bg-background border border-border rounded-lg text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none text-sm sm:text-base" />
                             </div>
                             <button type="submit" disabled={loading}
-                              className="w-full px-6 py-3 bg-gradient-to-r from-primary to-secondary text-background rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 text-sm sm:text-base">
+                              className="w-full px-6 py-3 cursor-pointer bg-gradient-to-r from-primary to-secondary text-background rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 text-sm sm:text-base">
                               {loading ? (
                                 <span className="flex items-center justify-center gap-2">
                                   <svg className="w-4 h-4 sm:w-5 sm:h-5 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24">
