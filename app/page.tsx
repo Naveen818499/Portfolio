@@ -12,7 +12,7 @@ function HeroSkeleton() {
         <div className="absolute -bottom-40 -left-40 w-60 h-60 sm:w-80 sm:h-80 bg-secondary/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '1s' }} />
       </div>
 
-      <div className="relative z-10 w-full max-w-4xl mx-auto text-center space-y-8 py-6 animate-pulse">
+      <div className="relative z-10 w-full max-w-4xl mx-auto text-center space-y-6 py-6 animate-pulse">
 
         {/* h1: text-4xl sm:text-5xl md:text-7xl — name */}
         <div className="space-y-2">
@@ -41,16 +41,17 @@ function HeroSkeleton() {
         </div>
 
         {/* buttons: flex-col sm:flex-row */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0">
-          <div className="h-11 sm:h-12 bg-cyan-500/30 rounded-lg w-full sm:w-36" />
-          <div className="h-11 sm:h-12 bg-white/10 border border-cyan-500/30 rounded-lg w-full sm:w-36" />
+        <div className="flex flex-col sm:flex-row gap-3 justify-center px-4 sm:px-0">
+          <div className="h-12 bg-cyan-500/50 rounded-lg w-full sm:w-36" />
+          <div className="h-12 bg-slate-500/40 rounded-lg w-full sm:w-36" />
+          <div className="h-12 bg-blue-500/50 rounded-lg w-full sm:w-48" />
         </div>
 
         {/* chevron down icon */}
-        <div className="pt-7">
-          <div className="w-7 h-7 bg-white/15 rounded-full mx-auto" />
+        <div className="pt-2">
+          {/* <div className="w-10 h-2 bg-white/15 rounded-full mx-auto" /> */}
+          <div className="w-10 h-2 rounded-full mx-auto bg-gradient-to-r from-cyan-500/10 via-cyan-400/40 to-cyan-400/10 animate-pulse" />
         </div>
-
       </div>
     </section>
   );

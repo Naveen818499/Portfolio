@@ -42,7 +42,7 @@ export default function HeroSection() {
           <p className="text-slate-400 text-base sm:text-lg">From Hyderabad, India</p>
         </div>
 
-        <div className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+        <div className="animate-fade-in-up" style={{ animationDelay: '0.2s', animationFillMode: 'both' }}>
           <h2 className="text-2xl md:text-3xl mb-2 font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
             {text}
             {/* <span className="animate-pulse">|</span>
@@ -50,7 +50,7 @@ export default function HeroSection() {
           </h2>
         </div>
 
-        <div className="overflow-hidden bg-card/30 backdrop-blur border border-border rounded-lg p-3 sm:p-4 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+        <div className="overflow-hidden bg-card/30 backdrop-blur border border-border rounded-lg p-3 sm:p-4 animate-fade-in-up" style={{ animationDelay: '0.4s', animationFillMode: 'both' }}>
           <div className="flex items-center gap-2 text-cyan-400 font-semibold text-xs sm:text-sm md:text-base whitespace-nowrap">
             <span className="shrink-0">Tech Stack:</span>
             <div className="flex-1 overflow-hidden">
@@ -59,11 +59,11 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <p className="text-sm sm:text-base lg:text-lg text-justify text-slate-300 leading-relaxed animate-fade-in-up px-2" style={{ animationDelay: '0.6s' }}>
-          Frontend Developer with 3.5+ years of hands-on experience in React, Vue, and Next.js. Pixel-perfectionist passionate about crafting highly responsive, visually consistent UIs, building scalable architectures, integrating RESTful APIs, and optimizing performance for seamless user experiences.
-        </p>
+        <p className="text-sm sm:text-base lg:text-lg text-justify text-slate-300 leading-relaxed animate-fade-in-up px-2" style={{ animationDelay: '0.6s', animationFillMode: 'both' }}>
+          {/* Frontend Developer with 3.5+ years of hands-on experience in React, Vue, and Next.js. Pixel-perfectionist passionate about crafting highly responsive, visually consistent UIs, building scalable architectures, integrating RESTful APIs, and optimizing performance for seamless user experiences. */}
+          I'm a Frontend Developer with 3.5+ years of experience building modern, scalable web applications. I specialize in React, Vue, Next.js, JavaScript, and TypeScript, with a strong focus on responsive design, reusable component architecture, API integration, and performance optimization.I enjoy turning Figma designs and complex requirements into clean, accessible, and production-ready interfaces.</p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up px-4 sm:px-0" style={{ animationDelay: '0.8s' }}>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up px-4 sm:px-0" style={{ animationDelay: '0.8s', animationFillMode: 'both' }}>
           <a href="/experience" className="px-6 sm:px-8 py-3 sm:py-4 bg-cyan-500 text-background font-semibold rounded-lg hover:bg-cyan-400 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-cyan-500/30 text-sm sm:text-base">
             View My Work
           </a>
@@ -73,7 +73,7 @@ export default function HeroSection() {
           <ResumeButton />
         </div>
 
-        <div className="animate-fade-in-up pt-7" style={{ animationDelay: '1s' }}>
+        <div className="animate-fade-in-up pt-7" style={{ animationDelay: '1s', animationFillMode: 'both' }}>
           <button onClick={() => window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })} className="mx-auto block text-cyan-400 hover:text-cyan-300 transition-colors animate-float">
             <ChevronDown size={28} />
           </button>
